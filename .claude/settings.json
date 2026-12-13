@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kicad": {
+      "command": "python",
+      "args": ["-m", "kicad_mcp"]
+    }
+  }
+}
